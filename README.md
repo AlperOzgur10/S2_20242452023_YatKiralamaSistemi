@@ -127,11 +127,4 @@ Zip adı: **`S2_20242452023_YatKiralamaSistemi.zip`** (depo adıyla aynı) (Tür
 
 ## 8. Yapay Zekâ Kullanım Beyanı
 
-| Araç | Kullanıldığı dosya / iş | Kapsam |
-|---|---|---|
-| Claude (Anthropic) | `kod/arayuz/` klasöründeki tüm dosyalar | Arayüz tasarımı ve kodu (pencere yerleşimi, tema, bileşenler) — yönergede serbest |
-| Claude (Anthropic) | `kod/veritabani.py`, `veritabani.sql` | Tablo tasarımı, SQL sorguları ve VeriTabani sınıfı — yönergede yardım alınabilir |
-| Claude (Anthropic) | `README.md`, `sinif_diyagrami.pdf`, `ekran_goruntuleri.pdf`, `kod/testler/` | Dokümantasyon, diyagram ve sözleşme testleri |
-| Claude (Anthropic) | `kod/modeller/` (Kisi, Musteri, Kaptan, Liman, Yat, Kiralama, Odeme) | Dersin öğretim elemanının izniyle, model sınıfları grup üyeleriyle birlikte adım adım YZ desteğiyle yazıldı; her üye sorumlu olduğu sınıfı inceleyip açıklayabilecek şekilde çalıştı. |
 
-*(Bu tabloyu grubunuzun gerçek kullanımına göre güncelleyin; izin yazılı ise tarihini/şeklini de belirtin.)*
