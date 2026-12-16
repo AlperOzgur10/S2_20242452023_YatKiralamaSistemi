@@ -32,8 +32,8 @@ gözden kaçmasına yol açar.
 
 | Üye            | Öğrenci No  | GitHub kullanıcı adı | Sorumlu olduğu iş mantığı (OOP) sınıfları | Diğer katkıları |
 |----------------|-------------|----------------------|-------------------------------------------|-----------------|
-| Basri Öztürk   | ...         | @ozturkbasri096 | `modeller/kisi.py` → **Kisi**, **Musteri**, **Kaptan** (kalıtım, soyut metot) | `testler/`, `.gitignore`, sunum |
-| Metehan Kavdir | ...         | @Natex808 | `modeller/yat.py` → **Liman**, **Yat** (kapsülleme, doğrulama) | `veritabani.py`, `requirements.txt` |
+| Basri Öztürk   | 20252425259         | @ozturkbasri096 | `modeller/kisi.py` → **Kisi**, **Musteri**, **Kaptan** (kalıtım, soyut metot) | `testler/`, `.gitignore`, sunum |
+| Metehan Kavdir | 20252425230         | @Natex808 | `modeller/yat.py` → **Liman**, **Yat** (kapsülleme, doğrulama) | `veritabani.py`, `requirements.txt` |
 | Alper Özgür    | 20242452023 | @AlperOzgur10 | `modeller/kiralama.py` → **Kiralama**, **Odeme** (iş kuralları) | `arayuz/` (GUI), `main.py`, `veritabani.sql`, README, UML diyagramı, ekran görüntüleri |
 
 > Her üye kendi dosyalarını **kendi GitHub hesabından** commit'ler (bkz. Yönerge Ek A).
