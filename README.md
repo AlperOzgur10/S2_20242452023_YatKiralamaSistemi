@@ -4,7 +4,7 @@
 
 | |  |
 |---|--|
-| **Section / Grup** | S2_G05 |
+| **Section / Grup** | S2_G05_YatKiralamaSistemi |
 | **GitHub deposu** | https://github.com/AlperOzgur10/S2_20242452023_YatKiralamaSistemi |
 | **GUI modülü** | CustomTkinter (Tkinter tabanlı) + `tkinter.ttk.Treeview` (tablolar) |
 | **Veri tabanı** | SQLite 3 — `kod/yat_kiralama.db` (kurulum gerektirmez) |
