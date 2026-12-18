@@ -4,7 +4,7 @@
 
 | |  |
 |---|--|
-| **Section / Grup** | S2_G05 |
+| **Section / Grup** | S2_G05_YatKiralamaSistemi |
 | **GitHub deposu** | https://github.com/AlperOzgur10/S2_20242452023_YatKiralamaSistemi |
 | **GUI modülü** | CustomTkinter (Tkinter tabanlı) + `tkinter.ttk.Treeview` (tablolar) |
 | **Veri tabanı** | SQLite 3 — `kod/yat_kiralama.db` (kurulum gerektirmez) |
@@ -128,3 +128,11 @@ Zip adı: **`S2_20242452023_YatKiralamaSistemi.zip`** (depo adıyla aynı) (Tür
 ## 8. Yapay Zekâ Kullanım Beyanı
 
 
+Kullanılan araç: **Claude Opus 5.5**
+
+| Katman | Kural | Bizim kullanımımız |
+|---|---|---|
+| Arayüz | Serbest | Arayüz kodu YZ ile yazıldı |
+| Veri tabanı | Destek alınabilir | Tablo tasarımı ve SQL'de destek |
+| Dokümantasyon | Serbest | README, diyagram, sunum |
+| OOP iş mantığı | Yasak | Bazı takıldığımız yerlerde yardım aldık |
